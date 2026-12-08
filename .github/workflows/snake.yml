@@ -13,6 +13,7 @@ jobs:
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          github_token: ${{ secrets.METRICS_TOKEN }}
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=5aa9ff&color_dots=ebedf0,b5e8ff,7df9ff,5aa9ff,a78bfa
             dist/github-contribution-grid-snake-dark.svg?color_snake=7DF9FF&color_dots=161b22,2a3f5f,4a73a8,7DF9FF,C3B1FF
