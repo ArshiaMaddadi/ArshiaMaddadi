@@ -20,7 +20,7 @@
 <td valign="middle" width="58%">
 
 <ul>
-<li>🧑‍💻 I'm <b>Arshia Maddadi</b>, a simple programmer living in <b>Tehran, Iran</b> 🇮🇷</li>
+<li>🧑‍💻 I'm <b>Arshia Maddadi</b>, a simple programmer living in <b>Tehran, Iran</b> </li>
 <li>🚀 I always try to get better in science and technology 🔬</li>
 <li>📚 This page is where I keep my achievements and the things I build</li>
 <li>💡 I love building things and giving them a soul ✨</li>
